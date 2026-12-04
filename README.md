@@ -79,8 +79,6 @@ $ns run
 # OUTPUT:
 
 
-<img width="1418" height="850" alt="image" src="https://github.com/user-attachments/assets/3cd33a80-7397-431b-a3ff-73e348cfc92b" />
-
 # RESULT:
 Thus the Stop and Wait protocol is implemented using NS2 and the output is verified successfully.
 
