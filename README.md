@@ -1,4 +1,7 @@
 # Cycle2- 5 -Implementation of stop and wait protocol -NS2-
+## Name: Pradeep N
+## Reg No:212223060201
+## Date: 10/12/2026
 ## IMPLEMENTATION OF STOP AND WAIT PROTOCOL
 # AIM:
 ## To implement Stop and Wait protocol using NS2 program.
@@ -77,6 +80,7 @@ $ns at 0.0 "$n1 label Receiver"
 $ns run
  ```
 # OUTPUT:
+<img width="674" height="388" alt="image" src="https://github.com/user-attachments/assets/b0e00cdb-e210-4a9b-8aba-178762cceb99" />
 
 
 # RESULT:
